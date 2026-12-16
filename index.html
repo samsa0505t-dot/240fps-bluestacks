@@ -19,167 +19,48 @@
       min-height: 100vh;
     }
     .container {
-      max-width: 750px;
+      max-width: 760px;
       margin: 0 auto;
-      background: rgba(24, 28, 40, 0.94);
+      background: rgba(24, 28, 40, 0.95);
       backdrop-filter: blur(10px);
       border: 1px solid #2a3145;
       border-radius: 16px;
       padding: 32px;
       box-shadow: 0 15px 35px rgba(0, 0, 0, 0.55);
     }
-    .top-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-    .brand-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(70, 115, 248, 0.16);
-      border: 1px solid rgba(70, 115, 248, 0.35);
-      color: #7ca0ff;
-      font-weight: 800;
-      font-size: 12.5px;
-      padding: 5px 14px;
-      border-radius: 999px;
-      letter-spacing: 0.6px;
-      text-transform: uppercase;
-    }
+    .top-bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+    .brand-tag { display: inline-flex; align-items: center; gap: 8px; background: rgba(70, 115, 248, 0.16); border: 1px solid rgba(70, 115, 248, 0.35); color: #7ca0ff; font-weight: 800; font-size: 12.5px; padding: 5px 14px; border-radius: 999px; letter-spacing: 0.6px; text-transform: uppercase; }
     .brand-tag span { color: #ffffff; }
     h1 { font-size: 26px; color: #ffffff; margin-bottom: 6px; line-height: 1.3; }
-    .subtitle {
-      color: #94a3b8;
-      font-size: 15px;
-      margin-bottom: 28px;
-      padding-bottom: 20px;
-      border-bottom: 1px solid #2a3145;
-    }
-    .step {
-      margin-bottom: 22px;
-      background: #141824;
-      border: 1px solid #252c3f;
-      border-radius: 12px;
-      padding: 22px;
-    }
+    .subtitle { color: #94a3b8; font-size: 15px; margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid #2a3145; }
+    .step { margin-bottom: 24px; background: #141824; border: 1px solid #252c3f; border-radius: 12px; padding: 22px; }
     .step h2 { font-size: 18px; color: #5b86ff; margin-bottom: 14px; }
     ul { padding-left: 20px; }
     li { margin-bottom: 12px; color: #cbd5e1; }
     li:last-child { margin-bottom: 0; }
     strong { color: #ffffff; }
-    code {
-      background: #22283a;
-      color: #fbbf24;
-      padding: 2px 6px;
-      border-radius: 4px;
-      font-family: monospace;
-      font-size: 14px;
-    }
-    .note {
-      background: rgba(70, 115, 248, 0.1);
-      border-left: 3px solid #4673f8;
-      padding: 10px 14px;
-      border-radius: 6px;
-      margin-top: 14px;
-      font-size: 13.5px;
-      color: #cbd5e1;
-    }
-    .warning {
-      background: rgba(245, 158, 11, 0.1);
-      border-left: 4px solid #f59e0b;
-      padding: 14px 16px;
-      border-radius: 8px;
-      margin-top: 16px;
-      font-size: 14px;
-      color: #fde68a;
-    }
-    .faq-item {
-      margin-bottom: 16px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid #252c3f;
-    }
+    code { background: #22283a; color: #fbbf24; padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 14px; }
+    .visual-card { margin-top: 16px; background: #0e111a; border: 1px solid #2a3145; border-radius: 10px; padding: 14px; text-align: center; }
+    .visual-card svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+    .visual-caption { font-size: 12.5px; color: #64748b; margin-top: 8px; }
+    .note { background: rgba(70, 115, 248, 0.1); border-left: 3px solid #4673f8; padding: 10px 14px; border-radius: 6px; margin-top: 14px; font-size: 13.5px; color: #cbd5e1; }
+    .warning { background: rgba(245, 158, 11, 0.1); border-left: 4px solid #f59e0b; padding: 14px 16px; border-radius: 8px; margin-top: 16px; font-size: 14px; color: #fde68a; }
+    .faq-item { margin-bottom: 18px; padding-bottom: 18px; border-bottom: 1px solid #252c3f; }
     .faq-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
     .faq-q { font-weight: 700; color: #ffffff; margin-bottom: 6px; font-size: 15.5px; }
     .faq-a { color: #94a3b8; font-size: 14.5px; }
-    .review-box {
-      margin-top: 28px;
-      background: linear-gradient(135deg, rgba(70, 115, 248, 0.18), rgba(56, 189, 248, 0.1));
-      border: 1px solid rgba(70, 115, 248, 0.4);
-      border-radius: 14px;
-      padding: 26px;
-      text-align: center;
-    }
-    .review-box h3 { color: #ffffff; font-size: 20px; margin-bottom: 8px; }
-    .review-box p { color: #cbd5e1; font-size: 14.5px; margin-bottom: 18px; }
-    .stars { font-size: 24px; letter-spacing: 4px; margin-bottom: 10px; }
-    .review-btn {
-      display: inline-block;
-      background: #4673f8;
-      color: #ffffff;
-      font-weight: 700;
-      font-size: 15px;
-      padding: 12px 26px;
-      border-radius: 10px;
-      text-decoration: none;
-      transition: background 0.2s, transform 0.15s;
-      box-shadow: 0 6px 20px rgba(70, 115, 248, 0.35);
-    }
-    .review-btn:hover {
-      background: #3662e3;
-      transform: translateY(-1px);
-    }
-    #auth-overlay {
-      position: fixed;
-      inset: 0;
-      background-color: #10131c;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' width='320' height='160' viewBox='0 0 320 160'%3E%3Ctext x='20' y='80' fill='%23ffffff' fill-opacity='0.03' font-family='sans-serif' font-weight='900' font-size='18' letter-spacing='2' transform='rotate(-15 160 80)'%3EFUNPAY • DOVERENZMS%3C/text%3E%3C/svg%3E");
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      z-index: 9999;
-      padding: 20px;
-    }
-    .auth-box {
-      background: #181c28;
-      border: 1px solid #2a3145;
-      padding: 32px;
-      border-radius: 16px;
-      width: 100%;
-      max-width: 430px;
-      text-align: center;
-      box-shadow: 0 20px 45px rgba(0,0,0,0.65);
-    }
+    .meme-review-box { margin-top: 28px; background: linear-gradient(135deg, rgba(70, 115, 248, 0.18), rgba(56, 189, 248, 0.1)); border: 1px solid rgba(70, 115, 248, 0.45); border-radius: 16px; padding: 26px; text-align: center; }
+    .meme-frame { background: #0b0d14; border: 2px solid #2d354d; border-radius: 12px; padding: 16px; max-width: 440px; margin: 0 auto 18px auto; box-shadow: 0 10px 25px rgba(0,0,0,0.4); }
+    .meme-top-text { font-weight: 800; font-size: 15px; color: #ffffff; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.4px; }
+    .meme-bottom-text { font-weight: 900; font-size: 17px; color: #fbbf24; margin-top: 10px; text-transform: uppercase; }
+    .review-btn { display: inline-block; background: #4673f8; color: #ffffff; font-weight: 700; font-size: 15.5px; padding: 13px 28px; border-radius: 10px; text-decoration: none; box-shadow: 0 6px 20px rgba(70, 115, 248, 0.4); }
+    #auth-overlay { position: fixed; inset: 0; background-color: #10131c; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' width='320' height='160' viewBox='0 0 320 160'%3E%3Ctext x='20' y='80' fill='%23ffffff' fill-opacity='0.03' font-family='sans-serif' font-weight='900' font-size='18' letter-spacing='2' transform='rotate(-15 160 80)'%3EFUNPAY • DOVERENZMS%3C/text%3E%3C/svg%3E"); display: flex; align-items: center; justify-content: center; z-index: 9999; padding: 20px; }
+    .auth-box { background: #181c28; border: 1px solid #2a3145; padding: 32px; border-radius: 16px; width: 100%; max-width: 430px; text-align: center; box-shadow: 0 20px 45px rgba(0,0,0,0.65); }
     .auth-box h2 { color: #fff; font-size: 21px; margin-bottom: 8px; }
     .auth-box p { color: #94a3b8; font-size: 14px; margin-bottom: 20px; }
-    .auth-box input {
-      width: 100%;
-      padding: 13px;
-      border-radius: 8px;
-      border: 1px solid #353e57;
-      background: #11141d;
-      color: #fff;
-      font-size: 15px;
-      text-align: center;
-      margin-bottom: 12px;
-      outline: none;
-    }
+    .auth-box input { width: 100%; padding: 13px; border-radius: 8px; border: 1px solid #353e57; background: #11141d; color: #fff; font-size: 15px; text-align: center; margin-bottom: 12px; outline: none; }
     .auth-box input:focus { border-color: #4673f8; }
-    .auth-box button {
-      width: 100%;
-      padding: 12px;
-      border-radius: 8px;
-      border: none;
-      background: #4673f8;
-      color: #fff;
-      font-weight: 700;
-      font-size: 16px;
-      cursor: pointer;
-    }
-    .auth-box button:hover { background: #3662e3; }
+    .auth-box button { width: 100%; padding: 12px; border-radius: 8px; border: none; background: #4673f8; color: #fff; font-weight: 700; font-size: 16px; cursor: pointer; }
     #error-msg { color: #f87171; font-size: 14px; margin-top: 12px; display: none; }
   </style>
 </head>
@@ -215,27 +96,72 @@
     <div class="step">
       <h2>2. Разблокировка 240 FPS и графика</h2>
       <ul>
-        <li>В настройках BlueStacks (шестеренка) во вкладке <strong>«Производительность»</strong> задай <strong>4 ядра</strong> (или 2, если у ЦП всего 4), <strong>4 ГБ ОЗУ</strong>, режим <strong>Высокая производительность</strong> и ползунок FPS на <strong>240</strong> → <strong>«Сохранить»</strong>.</li>
+        <li>Во вкладке <strong>«Производительность»</strong> задай <strong>4 ядра</strong> (или 2, если у ЦП всего 4), <strong>4 ГБ ОЗУ</strong>, режим <strong>Высокая производительность</strong> и ползунок FPS на <strong>240</strong> → <strong>«Сохранить»</strong>.</li>
         <li>Во вкладке <strong>«Телефон»</strong> выбери профиль <strong>ASUS ROG Phone 2</strong> → <strong>«Сохранить»</strong> (снимает лимит в 60 FPS).</li>
         <li>Во вкладке <strong>«Графика»</strong> поставь рендеринг <strong>Только OpenGL</strong> и текстуры ASTC — <strong>Аппаратное декодирование</strong> → <strong>«Сохранить изменения»</strong>.</li>
       </ul>
+
+      <div class="visual-card">
+        <svg viewBox="0 0 620 155" xmlns="http://w3.org">
+          <rect width="620" height="155" rx="10" fill="#151926"/>
+          <rect x="16" y="16" width="185" height="55" rx="8" fill="#1e2436" stroke="#334155"/>
+          <text x="28" y="38" fill="#94a3b8" font-family="sans-serif" font-size="11">ПРОИЗВОДИТЕЛЬНОСТЬ</text>
+          <text x="28" y="58" fill="#38bdf8" font-family="sans-serif" font-weight="bold" font-size="14">4 Ядра • 4 ГБ ОЗУ</text>
+          <rect x="217" y="16" width="185" height="55" rx="8" fill="#1e2436" stroke="#4673f8"/>
+          <text x="229" y="38" fill="#94a3b8" font-family="sans-serif" font-size="11">ЧАСТОТА КАДРОВ</text>
+          <text x="229" y="58" fill="#4ade80" font-family="sans-serif" font-weight="bold" font-size="15">240 FPS [ВКЛ]</text>
+          <rect x="418" y="16" width="186" height="55" rx="8" fill="#1e2436" stroke="#334155"/>
+          <text x="430" y="38" fill="#94a3b8" font-family="sans-serif" font-size="11">ПРОФИЛЬ ТЕЛЕФОНА</text>
+          <text x="430" y="58" fill="#fbbf24" font-family="sans-serif" font-weight="bold" font-size="13">ASUS ROG Phone 2</text>
+          <rect x="16" y="84" width="588" height="54" rx="8" fill="#1e2436" stroke="#334155"/>
+          <text x="28" y="106" fill="#94a3b8" font-family="sans-serif" font-size="11">ГРАФИКА И РЕНДЕРИНГ</text>
+          <text x="28" y="126" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="13">Только OpenGL  •  ASTC: Аппаратное декодирование  •  Дискретная GPU: ВКЛ</text>
+        </svg>
+        <div class="visual-caption">Шпаргалка правильных параметров в настройках BlueStacks 5</div>
+      </div>
+
       <div class="note">
         <strong>Примечание:</strong> В новых версиях BlueStacks пункта «Графический движок» нет, а жёлтая надпись под ASTC на современных видеокартах на FPS не влияет.
       </div>
     </div>
-
     <div class="step">
       <h2>3. Чёткая мышь и прицел без срывов</h2>
       <ul>
         <li>Нажми <code>Win + R</code> → <code>main.cpl</code> → вкладка <strong>«Параметры указателя»</strong>: поставь скорость на <strong>6-е деление</strong> и убери галочку с <em>повышенной точности указателя</em>.</li>
-        <li>В <strong>Standoff 2</strong> открой справа значок <strong>Клавиатуры</strong> → <strong>«Редактор игрового управления»</strong> и нажми правой кнопкой мыши по прицелу <strong>F1</strong>:
-          <br>• <strong>Чувствительность X:</strong> <code>1.15 – 1.30</code> (для 400 DPI — <code>2.20</code>).
-          <br>• <strong>Чувствительность Y:</strong> <code>0.65 – 0.75</code>.
-          <br>• <strong>Корректировка прицеливания</strong> (<em>Подстройка / Tweaks</em>): замени цифру <code>4</code> на <strong><code>16450</code></strong>.
-        </li>
-        <li>Закрой окно и нажми <strong>«Сохранить»</strong> справа внизу.</li>
+        <li>В <strong>Standoff 2</strong> открой справа значок <strong>Клавиатуры</strong> → <strong>«Редактор игрового управления»</strong> и нажми правой кнопкой мыши по прицелу <strong>F1</strong>.</li>
       </ul>
+
+      <div class="visual-card">
+        <svg viewBox="0 0 620 185" xmlns="http://w3.org">
+          <rect width="620" height="185" rx="10" fill="#151926"/>
+          <rect x="16" y="16" width="275" height="153" rx="8" fill="#1e2436" stroke="#334155"/>
+          <text x="30" y="38" fill="#7ca0ff" font-family="sans-serif" font-weight="bold" font-size="12">1. WINDOWS (main.cpl)</text>
+          <line x1="35" y1="68" x2="265" y2="68" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+          <rect x="145" y="57" width="10" height="22" rx="3" fill="#38bdf8"/>
+          <text x="30" y="95" fill="#cbd5e1" font-family="sans-serif" font-size="12">Скорость: ровно 6/11 (середина)</text>
+          <rect x="30" y="114" width="16" height="16" rx="3" fill="#0f172a" stroke="#ef4444" stroke-width="2"/>
+          <text x="54" y="127" fill="#f87171" font-family="sans-serif" font-weight="bold" font-size="12">Убрать галочку точности!</text>
+          <text x="30" y="150" fill="#94a3b8" font-family="sans-serif" font-size="11">(Отключает ускорение мыши)</text>
+
+          <rect x="308" y="16" width="296" height="153" rx="8" fill="#1e2436" stroke="#4673f8"/>
+          <text x="322" y="38" fill="#7ca0ff" font-family="sans-serif" font-weight="bold" font-size="12">2. НАСТРОЙКИ ПРИЦЕЛА (ПКМ по F1)</text>
+          <text x="322" y="65" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">Чувств-сть мыши X:</text>
+          <rect x="495" y="48" width="90" height="22" rx="4" fill="#0f172a"/>
+          <text x="512" y="63" fill="#4ade80" font-family="monospace" font-weight="bold" font-size="13">1.15-1.30</text>
+
+          <text x="322" y="95" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">Чувств-сть мыши Y:</text>
+          <rect x="495" y="78" width="90" height="22" rx="4" fill="#0f172a"/>
+          <text x="512" y="93" fill="#4ade80" font-family="monospace" font-weight="bold" font-size="13">0.65-0.75</text>
+
+          <text x="322" y="125" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">Корректировка (Tweaks):</text>
+          <rect x="495" y="108" width="90" height="22" rx="4" fill="#0f172a" stroke="#fbbf24"/>
+          <text x="520" y="124" fill="#fbbf24" font-family="monospace" font-weight="bold" font-size="14">16450</text>
+          <text x="322" y="152" fill="#94a3b8" font-family="sans-serif" font-size="11">Замени стандартную цифру 4 на 16450</text>
+        </svg>
+        <div class="visual-caption">Точные значения для мыши Windows и прицела F1 (для 400 DPI ставь X = 2.20)</div>
+      </div>
     </div>
+
     <div class="step">
       <h2>4. Финальная настройка игры и Windows</h2>
       <ul>
@@ -247,13 +173,31 @@
         <strong>Если FPS ниже 60:</strong> открой Диспетчер задач (<code>Ctrl + Shift + Esc</code>) → «Производительность» → «ЦП» и проверь, включена ли <strong>Виртуализация</strong> (при необходимости включается в BIOS: <em>Intel VT-x</em> / <em>AMD SVM</em>).
       </div>
     </div>
-
     <div class="step">
       <h2>Частые вопросы (FAQ)</h2>
       
       <div class="faq-item">
         <div class="faq-q">❓ Как сделать смену оружия на 1, 2, 3 как в CS?</div>
-        <div class="faq-a">Открой <strong>Редактор игрового управления</strong>, вытащи инструмент <strong>«Свайп»</strong> (круг со стрелками), уменьши его за край и поставь центром на кнопку с ножиком. Затем нажми на плашку <strong>«Вверх»</strong> и задай <code>1</code> (автомат), на <strong>«Влево»</strong> — <code>2</code> (пистолет), на <strong>«Вниз»</strong> (или в сторону ножа) — <code>3</code> (нож), и нажми <strong>«Сохранить»</strong>.</div>
+        <div class="faq-a">Открой <strong>Редактор игрового управления</strong>, вытащи инструмент <strong>«Свайп»</strong> (круг со стрелками), уменьши его за край и поставь центром на кнопку с ножиком. Затем нажми на плашки по краям и задай: <strong>Вверх = <code>1</code></strong> (автомат), <strong>Влево = <code>2</code></strong> (пистолет), <strong>Вниз = <code>3</code></strong> (нож) → нажми <strong>«Сохранить»</strong>.</div>
+
+        <div class="visual-card">
+          <svg viewBox="0 0 420 150" xmlns="http://w3.org">
+            <rect width="420" height="150" rx="10" fill="#151926"/>
+            <circle cx="210" cy="75" r="54" fill="rgba(70,115,248,0.12)" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6 4"/>
+            <circle cx="210" cy="75" r="20" fill="#1e293b" stroke="#64748b"/>
+            <text x="193" y="79" fill="#94a3b8" font-family="sans-serif" font-size="10" font-weight="bold">ОРУЖИЕ</text>
+            <rect x="194" y="10" width="32" height="22" rx="6" fill="#4673f8"/>
+            <text x="206" y="25" fill="#fff" font-family="monospace" font-weight="bold" font-size="14">1</text>
+            <text x="234" y="25" fill="#cbd5e1" font-family="sans-serif" font-size="11">Автомат</text>
+            <rect x="140" y="64" width="32" height="22" rx="6" fill="#4673f8"/>
+            <text x="152" y="79" fill="#fff" font-family="monospace" font-weight="bold" font-size="14">2</text>
+            <text x="75" y="79" fill="#cbd5e1" font-family="sans-serif" font-size="11">Пистолет</text>
+            <rect x="194" y="118" width="32" height="22" rx="6" fill="#4673f8"/>
+            <text x="206" y="133" fill="#fff" font-family="monospace" font-weight="bold" font-size="14">3</text>
+            <text x="234" y="133" fill="#cbd5e1" font-family="sans-serif" font-size="11">Нож</text>
+          </svg>
+          <div class="visual-caption">Схема назначения клавиш 1, 2, 3 на круговом свайпе поверх кнопки оружия</div>
+        </div>
       </div>
 
       <div class="faq-item">
@@ -267,28 +211,63 @@
       </div>
     </div>
 
-    <div class="review-box">
-      <div class="stars">⭐⭐⭐⭐⭐</div>
-      <h3>Понравился результат? Оставьте отзыв!</h3>
-      <p>Если настройка помогла поднять FPS и улучшить стрельбу — нажмите на кнопку ниже, откройте свой заказ на <strong>FunPay</strong>, подтвердите выполнение и оцените работу магазина <strong>DoverenZMS</strong> на 5 звёзд!</p>
+    <div class="meme-review-box">
+      <div class="meme-frame">
+        <div class="meme-top-text">Когда настроил покупателю 240 FPS и сенсу как в CS:</div>
+        <svg viewBox="0 0 360 190" xmlns="http://w3.org" style="max-width:340px; margin:0 auto; display:block;">
+          <rect width="360" height="190" rx="8" fill="#161b29"/>
+          <rect x="230" y="25" width="110" height="75" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+          <text x="245" y="58" fill="#4ade80" font-family="monospace" font-weight="bold" font-size="16">240 FPS</text>
+          <text x="245" y="78" fill="#94a3b8" font-family="sans-serif" font-size="10">HEADSHOT +100</text>
+          <rect x="275" y="100" width="20" height="18" fill="#334155"/>
+          <rect x="255" y="118" width="60" height="6" rx="3" fill="#475569"/>
+          <polygon points="85,55 100,20 125,48" fill="#cbd5e1"/>
+          <polygon points="165,48 190,20 205,55" fill="#cbd5e1"/>
+          <polygon points="92,50 101,28 118,47" fill="#f472b6"/>
+          <polygon points="172,47 189,28 198,50" fill="#f472b6"/>
+          <ellipse cx="145" cy="95" rx="62" ry="52" fill="#e2e8f0"/>
+          <path d="M 80 90 A 65 65 0 0 1 210 90" fill="none" stroke="#4673f8" stroke-width="8"/>
+          <rect x="70" y="75" width="16" height="36" rx="8" fill="#3b82f6"/>
+          <rect x="204" y="75" width="16" height="36" rx="8" fill="#3b82f6"/>
+          <circle cx="122" cy="92" r="14" fill="#0f172a"/>
+          <circle cx="168" cy="92" r="14" fill="#0f172a"/>
+          <circle cx="117" cy="87" r="5" fill="#ffffff"/>
+          <circle cx="163" cy="87" r="5" fill="#ffffff"/>
+          <circle cx="126" cy="96" r="2" fill="#ffffff"/>
+          <circle cx="172" cy="96" r="2" fill="#ffffff"/>
+          <polygon points="141,106 149,106 145,111" fill="#f472b6"/>
+          <path d="M 136 115 Q 145 122 145 111 Q 145 122 154 115" fill="none" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>
+          <ellipse cx="110" cy="155" rx="22" ry="14" fill="#cbd5e1"/>
+          <ellipse cx="180" cy="155" rx="22" ry="14" fill="#cbd5e1"/>
+          <text x="18" y="38" fill="#fbbf24" font-size="18">⭐ ⭐ ⭐ ⭐ ⭐</text>
+        </svg>
+        <div class="meme-bottom-text">...и сидишь ждёшь свои 5 звёзд 🥺👉👈</div>
+      </div>
+
+      <p style="color:#cbd5e1; font-size:14.5px; margin-bottom:16px;">Нажми на кнопку ниже, открой свой заказ на <strong>FunPay</strong>, подтверди выполнение и оцени работу магазина <strong>DoverenZMS</strong> на 5 ⭐!</p>
       <a href="https://funpay.com" target="_blank" class="review-btn">👉 Перейти в заказы FunPay и оставить 5 ⭐</a>
     </div>
   </div>
 
   <script>
-    const SECRET_PHRASE = "обещаю что поставлю пять звезд";
+    const ALLOWED_CODES = ["поставлю 5 звезд", "1"];
 
-    if (localStorage.getItem("bs_pro_unlocked_v3") === "true") {
+    if (localStorage.getItem("bs_pro_unlocked_v5") === "true") {
       document.getElementById("auth-overlay").style.display = "none";
     }
 
     function checkPass() {
       const rawInput = document.getElementById("pass-input").value;
-      const cleanInput = rawInput.toLowerCase().replace(/[,!.?]/g, "").replace(/\s+/g, " ").trim();
+      const cleanInput = rawInput
+        .toLowerCase()
+        .replace(/ё/g, "е")
+        .replace(/[,!.?]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
       const errorMsg = document.getElementById("error-msg");
 
-      if (cleanInput === SECRET_PHRASE) {
-        localStorage.setItem("bs_pro_unlocked_v3", "true");
+      if (ALLOWED_CODES.includes(cleanInput)) {
+        localStorage.setItem("bs_pro_unlocked_v5", "true");
         document.getElementById("auth-overlay").style.display = "none";
       } else {
         errorMsg.style.display = "block";
