@@ -110,20 +110,27 @@
       background: linear-gradient(135deg, rgba(70, 115, 248, 0.18), rgba(56, 189, 248, 0.1));
       border: 1px solid rgba(70, 115, 248, 0.4);
       border-radius: 14px;
-      padding: 24px;
+      padding: 26px;
       text-align: center;
     }
-    .review-box h3 { color: #ffffff; font-size: 19px; margin-bottom: 8px; }
-    .review-box p { color: #cbd5e1; font-size: 14.5px; margin-bottom: 14px; }
+    .review-box h3 { color: #ffffff; font-size: 20px; margin-bottom: 8px; }
+    .review-box p { color: #cbd5e1; font-size: 14.5px; margin-bottom: 18px; }
     .stars { font-size: 24px; letter-spacing: 4px; margin-bottom: 10px; }
-    .review-hint {
+    .review-btn {
       display: inline-block;
       background: #4673f8;
       color: #ffffff;
       font-weight: 700;
-      font-size: 14px;
-      padding: 10px 22px;
-      border-radius: 8px;
+      font-size: 15px;
+      padding: 12px 26px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 6px 20px rgba(70, 115, 248, 0.35);
+    }
+    .review-btn:hover {
+      background: #3662e3;
+      transform: translateY(-1px);
     }
     #auth-overlay {
       position: fixed;
@@ -142,7 +149,7 @@
       padding: 32px;
       border-radius: 16px;
       width: 100%;
-      max-width: 390px;
+      max-width: 430px;
       text-align: center;
       box-shadow: 0 20px 45px rgba(0,0,0,0.65);
     }
@@ -150,12 +157,12 @@
     .auth-box p { color: #94a3b8; font-size: 14px; margin-bottom: 20px; }
     .auth-box input {
       width: 100%;
-      padding: 12px;
+      padding: 13px;
       border-radius: 8px;
       border: 1px solid #353e57;
       background: #11141d;
       color: #fff;
-      font-size: 16px;
+      font-size: 15px;
       text-align: center;
       margin-bottom: 12px;
       outline: none;
@@ -182,10 +189,10 @@
     <div class="auth-box">
       <div class="brand-tag" style="margin-bottom:14px;">FUNPAY • <span>DOVERENZMS</span></div>
       <h2>Доступ к гайду</h2>
-      <p>Введите код доступа, полученный после оплаты заказа у продавца <strong>DoverenZMS</strong></p>
-      <input type="text" id="pass-input" placeholder="Введите код..." onkeypress="if(event.key==='Enter') checkPass()">
+      <p>Введите кодовую фразу из сообщения заказа от продавца <strong>DoverenZMS</strong></p>
+      <input type="text" id="pass-input" placeholder="Введите фразу для входа..." onkeypress="if(event.key==='Enter') checkPass()">
       <button onclick="checkPass()">Открыть гайд</button>
-      <div id="error-msg">Неверный код! Проверьте правильность ввода.</div>
+      <div id="error-msg">Неверная фраза! Скопируйте пароль точно из заказа.</div>
     </div>
   </div>
 
@@ -200,56 +207,44 @@
     <div class="step">
       <h2>1. Правильная версия окна (Pie 64-bit)</h2>
       <ul>
-        <li>Запусти обычный <strong>BlueStacks 5</strong> и открой <strong>Менеджер окон</strong> — для этого нажми <code>Ctrl + Shift + 8</code> (или нажми на значок трёх квадратиков на узкой панели справа, либо найди через меню «Пуск» программу <strong>BlueStacks Multi-Instance Manager</strong>).</li>
-        <li>Посмотри, какая версия указана в списке. Для стабильных 240 FPS нужна строго <strong>Pie 64-bit</strong>.</li>
-        <li>Если там другая версия (например, Nougat 32-bit): нажми внизу синюю кнопку <strong>«Окно»</strong> → <strong>«Новое окно»</strong> → выбери <strong>Pie 64-bit</strong> → <strong>«Далее»</strong> → <strong>«Скачать»</strong>.</li>
-        <li>После скачивания запускай игру <strong>только через это новое окно</strong> (напротив него можно нажать на значок ярлыка, чтобы вынести его на рабочий стол).</li>
+        <li>Открой <strong>Менеджер окон</strong> через <code>Ctrl + Shift + 8</code> (или ярлык <strong>Multi-Instance Manager</strong>).</li>
+        <li>Для 240 FPS нужна строго <strong>Pie 64-bit</strong>. Если стоит другая версия — нажми <strong>«Окно»</strong> → <strong>«Новое окно»</strong> → <strong>Pie 64-bit</strong> → <strong>«Скачать»</strong> и запускай игру только через него.</li>
       </ul>
     </div>
 
     <div class="step">
       <h2>2. Разблокировка 240 FPS и графика</h2>
       <ul>
-        <li>В правом нижнем углу BlueStacks нажми на <strong>Шестеренку</strong> (Настройки) и открой вкладку <strong>«Производительность»</strong>:
-          <br>• <strong>CPU (процессор):</strong> выбери <strong>Высокая (4 ядра)</strong> (если у процессора всего 4 ядра — ставь 2).
-          <br>• <strong>Память (ОЗУ):</strong> выбери <strong>Повышенная (4 ГБ)</strong>.
-          <br>• <strong>Режим производительности:</strong> поставь <strong>Высокая производительность</strong>.
-          <br>• Включи ползунок <strong>«Активировать высокую частоту кадров»</strong> и сдвинь шкалу вправо до <strong>240</strong> (ниже можно также включить счётчик FPS во время игры). Нажми <strong>«Сохранить»</strong>.
-        </li>
-        <li>Перейди слева во вкладку <strong>«Телефон»</strong>: в списке выбери профиль <strong>ASUS ROG Phone 2</strong> и нажми <strong>«Сохранить»</strong> — именно он снимает скрытый лимит в 60 кадров в Standoff 2.</li>
-        <li>Открой вкладку <strong>«Графика»</strong>:
-          <br>• <strong>Графический рендеринг:</strong> выбери <strong>Только OpenGL</strong> (если вдруг появятся баги текстур — поставь DirectX).
-          <br>• <strong>Рендеринг интерфейса:</strong> <strong>OpenGL</strong> (или Авто).
-          <br>• <strong>Текстуры ASTC (Бета):</strong> <strong>Аппаратное декодирование</strong>.
-          <br>• Нажми <strong>«Сохранить изменения»</strong> и перезапусти эмулятор.
-        </li>
+        <li>В настройках BlueStacks (шестеренка) во вкладке <strong>«Производительность»</strong> задай <strong>4 ядра</strong> (или 2, если у ЦП всего 4), <strong>4 ГБ ОЗУ</strong>, режим <strong>Высокая производительность</strong> и ползунок FPS на <strong>240</strong> → <strong>«Сохранить»</strong>.</li>
+        <li>Во вкладке <strong>«Телефон»</strong> выбери профиль <strong>ASUS ROG Phone 2</strong> → <strong>«Сохранить»</strong> (снимает лимит в 60 FPS).</li>
+        <li>Во вкладке <strong>«Графика»</strong> поставь рендеринг <strong>Только OpenGL</strong> и текстуры ASTC — <strong>Аппаратное декодирование</strong> → <strong>«Сохранить изменения»</strong>.</li>
       </ul>
       <div class="note">
-        <strong>Примечание:</strong> В свежих версиях BlueStacks пункта «Графический движок» больше нет — это нормально. Если под пунктом ASTC появится жёлтая надпись <em>«Аппаратное декодирование недоступно...»</em> — не обращай внимания, для современных видеокарт это стандартно и на FPS не влияет.
+        <strong>Примечание:</strong> В новых версиях BlueStacks пункта «Графический движок» нет, а жёлтая надпись под ASTC на современных видеокартах на FPS не влияет.
       </div>
     </div>
 
     <div class="step">
       <h2>3. Чёткая мышь и прицел без срывов</h2>
       <ul>
-        <li><strong>Убираем ускорение мыши в Windows:</strong> зажми <code>Win + R</code>, впиши <code>main.cpl</code> и нажми <strong>Enter</strong>. Во вкладке <strong>«Параметры указателя»</strong> поставь скорость ровно посередине (6-е деление из 11) и обязательно <strong>убери галочку</strong> с <em>«Включить повышенную точность установки указателя»</em> → <strong>ОК</strong>.</li>
-        <li><strong>Настраиваем прицел в игре:</strong> запусти сам <strong>Standoff 2</strong> (чтобы ты был в главном меню игры). На узкой правой панели нажми на значок <strong>Клавиатуры</strong> («Игровое управление») → в самом низу нажми <strong>«Редактор игрового управления»</strong>.</li>
-        <li>Поверх экрана игры (ближе к центру экрана) найди кружочек со значком <strong>прицела (F1)</strong> и нажми по нему <strong>правой кнопкой мыши</strong>.</li>
-        <li>В открывшемся окне <strong>«Настройки прицела и стрельбы»</strong> выставь параметры:
-          <br>• <strong>Чувствительность мыши X:</strong> <code>1.15 – 1.30</code> (если на мышке 400 DPI — ставь <code>2.20</code>).
-          <br>• <strong>Чувствительность мыши Y:</strong> <code>0.65 – 0.75</code> (убирает резкий увод прицела вверх).
-          <br>• <strong>Корректировка прицеливания</strong> (в старых версиях называется <em>Подстройка / Tweaks</em>): замени стандартную цифру <code>4</code> на <strong><code>16450</code></strong>.
+        <li>Нажми <code>Win + R</code> → <code>main.cpl</code> → вкладка <strong>«Параметры указателя»</strong>: поставь скорость на <strong>6-е деление</strong> и убери галочку с <em>повышенной точности указателя</em>.</li>
+        <li>В <strong>Standoff 2</strong> открой справа значок <strong>Клавиатуры</strong> → <strong>«Редактор игрового управления»</strong> и нажми правой кнопкой мыши по прицелу <strong>F1</strong>:
+          <br>• <strong>Чувствительность X:</strong> <code>1.15 – 1.30</code> (для 400 DPI — <code>2.20</code>).
+          <br>• <strong>Чувствительность Y:</strong> <code>0.65 – 0.75</code>.
+          <br>• <strong>Корректировка прицеливания</strong> (<em>Подстройка / Tweaks</em>): замени цифру <code>4</code> на <strong><code>16450</code></strong>.
         </li>
-        <li>Закрой это окно крестиком и нажми синюю кнопку <s
-                                                                 <div class="step">
+        <li>Закрой окно и нажми <strong>«Сохранить»</strong> справа внизу.</li>
+      </ul>
+    </div>
+    <div class="step">
       <h2>4. Финальная настройка игры и Windows</h2>
       <ul>
-        <li><strong>Внутри Standoff 2:</strong> зайди в Настройки (шестеренка слева внизу) → <strong>«Видео»</strong>. Поставь целевую частоту кадров <strong>120 или 144</strong> (максимум из списка), качество шейдеров и эффектов — на <strong>Очень низкое</strong>, сглаживание — <strong>Откл.</strong> → <strong>Применить</strong>.</li>
-        <li><strong>Питание Windows:</strong> нажми <code>Win + R</code> → впиши <code>powercfg.cpl</code> → <strong>Enter</strong> → выбери <strong>«Высокая производительность»</strong>.</li>
-        <li><strong>Приоритет ярлыка:</strong> на рабочем столе нажми правой кнопкой по ярлыку эмулятора → <strong>«Свойства»</strong> → вкладка <strong>«Совместимость»</strong> → поставь галочку <strong>«Отключить оптимизацию во весь экран»</strong> → <strong>ОК</strong>.</li>
+        <li><strong>В Standoff 2:</strong> в разделе <strong>«Видео»</strong> выбери частоту кадров <strong>120 или 144</strong>, шейдеры и эффекты на минимум, сглаживание — <strong>Откл.</strong> В разделе <strong>«Управление»</strong> скрути <strong>Ускорение</strong> на <code>0.00</code>.</li>
+        <li><strong>Питание Windows:</strong> <code>Win + R</code> → <code>powercfg.cpl</code> → выбери <strong>«Высокая производительность»</strong>.</li>
+        <li><strong>Ярлык:</strong> правый клик по ярлыку эмулятора → <strong>«Свойства»</strong> → <strong>«Совместимость»</strong> → галочка на <strong>«Отключить оптимизацию во весь экран»</strong>.</li>
       </ul>
       <div class="warning">
-        <strong>Если FPS всё равно застрял ниже 60:</strong> открой «Диспетчер задач» (<code>Ctrl + Shift + Esc</code>) → вкладка «Производительность» → «ЦП». Посмотри в правый нижний угол: если напротив слова <strong>«Виртуализация»</strong> написано «Отключено», её нужно включить через BIOS (в настройках процессора пункт <em>Intel VT-x</em> или <em>AMD SVM</em>).
+        <strong>Если FPS ниже 60:</strong> открой Диспетчер задач (<code>Ctrl + Shift + Esc</code>) → «Производительность» → «ЦП» и проверь, включена ли <strong>Виртуализация</strong> (при необходимости включается в BIOS: <em>Intel VT-x</em> / <em>AMD SVM</em>).
       </div>
     </div>
 
@@ -257,52 +252,43 @@
       <h2>Частые вопросы (FAQ)</h2>
       
       <div class="faq-item">
+        <div class="faq-q">❓ Как сделать смену оружия на 1, 2, 3 как в CS?</div>
+        <div class="faq-a">Открой <strong>Редактор игрового управления</strong>, вытащи инструмент <strong>«Свайп»</strong> (круг со стрелками), уменьши его за край и поставь центром на кнопку с ножиком. Затем нажми на плашку <strong>«Вверх»</strong> и задай <code>1</code> (автомат), на <strong>«Влево»</strong> — <code>2</code> (пистолет), на <strong>«Вниз»</strong> (или в сторону ножа) — <code>3</code> (нож), и нажми <strong>«Сохранить»</strong>.</div>
+      </div>
+
+      <div class="faq-item">
         <div class="faq-q">❓ У меня монитор 60 Гц, нужно ли ставить 240 FPS?</div>
-        <div class="faq-a">Да, обязательно. Даже на экране 60 Гц при 240 FPS в игре пропадает задержка мыши (инпут-лаг), прицел двигается намного плавнее, а выстрелы регистрируются быстрее (как в CS).</div>
+        <div class="faq-a">Да, обязательно. При 240 FPS исчезает задержка мыши (инпут-лаг), прицел ходит плавнее, а выстрелы регистрируются быстрее даже на экране 60 Гц.</div>
       </div>
 
       <div class="faq-item">
-        <div class="faq-q">❓ Не будет ли сильнее греться ПК из-за этих настроек?</div>
-        <div class="faq-a">Нет, переживать не о чем. Для современного ПК Standoff 2 — это очень лёгкая нагрузка, а схема «Высокая производительность» просто убирает искусственные тормоза в играх и абсолютно безопасна для железа.</div>
-      </div>
-
-      <div class="faq-item">
-        <div class="faq-q">❓ Не помешает ли это в других играх (например, в CS2)?</div>
-        <div class="faq-a">Нет, в CS2 сенса не собьётся (игра использует прямой ввод с мыши), а отключение ускорения мыши и режим «Высокая производительность» — это стандартные настройки про-игроков для всех шутеров.</div>
-      </div>
-
-      <div class="faq-item">
-        <div class="faq-q">❓ Нужно ли что-то менять обратно после выхода из игры?</div>
-        <div class="faq-a">Нет, все настройки сохраняются навсегда. Единственное — в будущем запускай игру именно через настроенное окно <strong>Pie 64-bit</strong>.</div>
-      </div>
-
-      <div class="faq-item">
-        <div class="faq-q">❓ Что лучше вписать в корректировку прицела: 16450 или 21058?</div>
-        <div class="faq-a">Начинай с <strong>16450</strong> — это самый универсальный вариант, который убирает залипание мыши у 99% игроков. Значение <strong>21058</strong> стоит пробовать только как запасное, если вдруг останутся микрорывки.</div>
+        <div class="faq-q">❓ Не будет ли греться ПК и не собьётся ли сенса в CS2?</div>
+        <div class="faq-a">Нет, настройки безопасны для ПК, в CS2 сенса не изменится (игра использует прямой ввод с мыши), а все параметры сохраняются навсегда.</div>
       </div>
     </div>
 
     <div class="review-box">
       <div class="stars">⭐⭐⭐⭐⭐</div>
       <h3>Понравился результат? Оставьте отзыв!</h3>
-      <p>Если настройка помогла поднять FPS и улучшить стрельбу — пожалуйста, вернитесь в чат заказа на <strong>FunPay</strong>, нажмите кнопку <strong>«Подтвердить выполнение заказа»</strong> и оцените работу магазина <strong>DoverenZMS</strong> на 5 звёзд. Ваша поддержка очень помогает!</p>
-      <div class="review-hint">FunPay • Магазин DoverenZMS — Спасибо за покупку!</div>
+      <p>Если настройка помогла поднять FPS и улучшить стрельбу — нажмите на кнопку ниже, откройте свой заказ на <strong>FunPay</strong>, подтвердите выполнение и оцените работу магазина <strong>DoverenZMS</strong> на 5 звёзд!</p>
+      <a href="https://funpay.com" target="_blank" class="review-btn">👉 Перейти в заказы FunPay и оставить 5 ⭐</a>
     </div>
   </div>
 
   <script>
-    const SECRET_CODE = "BOOST";
+    const SECRET_PHRASE = "обещаю что поставлю пять звезд";
 
-    if (localStorage.getItem("bs_pro_unlocked_v2") === SECRET_CODE) {
+    if (localStorage.getItem("bs_pro_unlocked_v3") === "true") {
       document.getElementById("auth-overlay").style.display = "none";
     }
 
     function checkPass() {
-      const input = document.getElementById("pass-input").value.trim();
+      const rawInput = document.getElementById("pass-input").value;
+      const cleanInput = rawInput.toLowerCase().replace(/[,!.?]/g, "").replace(/\s+/g, " ").trim();
       const errorMsg = document.getElementById("error-msg");
 
-      if (input === SECRET_CODE) {
-        localStorage.setItem("bs_pro_unlocked_v2", SECRET_CODE);
+      if (cleanInput === SECRET_PHRASE) {
+        localStorage.setItem("bs_pro_unlocked_v3", "true");
         document.getElementById("auth-overlay").style.display = "none";
       } else {
         errorMsg.style.display = "block";
